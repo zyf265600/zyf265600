@@ -2,17 +2,21 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=YifeiZhang.YifeiZhang" />
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!;+I'm+York(Yifei)+Zhang!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!;I'm+York+(Yifei)+Zhang!" />
 </h1>
 
 <!-- 求职意向 -->
-<h3 align="center">Looking for Software Developer Intern (Sep 2025 – Dec 2025)</h3>
+<h3 align="center">Looking for 8-month ML Systems / AI Infrastructure Internships (2027)</h3>
 
 <br/>
 
 <div align="center">
 
-🔭 I’m currently studying **Computer Engineering** at **University of Waterloo**
+🎓 **MScAC** student at the **University of Toronto** · B.A.Sc. in **Computer Engineering** from **University of Waterloo**
+
+🔭 Currently working on **vector search** research and **LLM agents**
+
+💼 Six co-op terms, including **StackAdapt**, **Vivid Seats** and **Versaterm**
 
 💬 Feel free to open an issue **[here](https://github.com/zyf265600/zyf265600/issues)** to ask me anything
 
@@ -23,6 +27,10 @@
   <!-- 邮箱 -->
   <a href="mailto:zhangyifeide@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+  </a>
+  <!-- 个人网站 -->
+  <a href="https://zyf265600.com" target="_blank">
+    <img src="https://img.shields.io/badge/Website-7fb2f0?style=for-the-badge&logo=astro&logoColor=white" />
   </a>
   <!-- LinkedIn -->
   <a href="https://linkedin.com/in/york-zhang/" target="_blank">
@@ -37,8 +45,8 @@
 <br/>
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=java,python,c,cpp,nodejs,github,javascript,typescript,express,mongodb,docker,aws,nextjs,redux,tailwindcss" /><br>
-    <img src="https://skillicons.dev/icons?i=react,mui,mysql,flask,html,css,vscode,figma,git,nginx,jenkins,pytorch,tensorflow,postman" />
+    <img src="https://skillicons.dev/icons?i=python,java,c,cpp,go,rust,ruby,js,ts,pytorch,react,rails,graphql,nodejs" /><br>
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,kubernetes,docker,linux,git,github" />
 </div>
 
 <br/>
@@ -71,7 +79,7 @@
 <hr/>
 
 <h3 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!;+Connect+with+me+on+LinkedIn!;+Or+try+my+chatbot." />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!;Connect+with+me+on+LinkedIn!;Or+visit+zyf265600.com" />
 </h3>
 
 <br/>
