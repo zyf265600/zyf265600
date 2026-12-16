@@ -1,37 +1,41 @@
 name: Generate snake animation
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # every 12 hours, at minute 0
+    - cron: "0 */12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
-    - main
+      - main
+
+# Only one run at a time; a newer run replaces a queued one.
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+permissions:
+  contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
- 
+      # svg-only runs on Node.js, so it does not pull a Docker image
+      # (the Docker image pull was failing with 429 Too Many Requests).
       - name: generate snake.svg
-        uses: Platane/snk@v3
-        id: snake-gif
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # github_user_name: zyf265600
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
-            dist/snake.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          
+            dist/snake.svg?color_snake=#1f6feb&color_dots=#ebedf0,#b6d4fe,#79b8ff,#2f81f7,#1f6feb
+            dist/snake-dark.svg?palette=github-dark&color_snake=#2f81f7&color_dots=#161b22,#0d2d5c,#134a96,#1f6feb,#2f81f7
 
       - name: push snake.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v2.6.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
