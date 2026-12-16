@@ -42,7 +42,7 @@
 
 <br/>
 
-- 📚 **ResearchGround**: paper recommendation + research agent (retrieval, ranking, LangGraph)
+- 📚 **Paper recommendation & research agent**: retrieval, ranking, LangGraph
 - 🧭 **Vector search research**: ANN indexes (HNSW) and vector search in PostgreSQL
 
 <br/>
